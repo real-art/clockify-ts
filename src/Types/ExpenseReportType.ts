@@ -1,8 +1,10 @@
 export type ExpenseReportType  = {
   totals: Totals
   expenses: Expense[]
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   reportName: any
   exportFields: string[]
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   customFields: any
 }
 
@@ -54,6 +56,7 @@ export type Expense = {
   billable: boolean
   fileId: string
   quantity: number
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   approvalRequestId: any
   userName: string
   userEmail: string
@@ -73,5 +76,6 @@ export type Expense = {
 
 export type UserCustomField = {
   customFieldId: string
+   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   value: any
 }
