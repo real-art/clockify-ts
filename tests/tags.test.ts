@@ -1,6 +1,6 @@
 import { test, expect } from '@jest/globals';
 import Clockify from "../src/Clockify";
-import {clockifyApiKey, testTagId, testWorkspaceId} from "./utils";
+import {clockifyApiKey, testWorkspaceId} from "./utils";
 
 const clockify = new Clockify(clockifyApiKey);
 
