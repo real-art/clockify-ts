@@ -2,8 +2,6 @@ import ClockifyAPI, {IDeletable, IGettable, IPuttable} from "../../../../../Api/
 import UpdateClientQuery from "../../../../../Queries/UpdateClientQuery";
 import type { UpdateClientType } from "../../../../../Types/UpdateClientType";
 import type { ClientType } from "../../../../../Types/ClientType";
-import ProjectsQuery from "../../../../../Queries/ProjectsQuery";
-import {ProjectType} from "../../../../../Types/ProjectType";
 
 export default class Client extends ClockifyAPI implements IPuttable<ClientType>, IGettable<ClientType>, IDeletable<ClientType> {
 
